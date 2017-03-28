@@ -8,5 +8,6 @@ Each api need parameters System.Security.Cryptography.X509Certificates.StoreName
 
 certSubject is the certificate subject, we could find the value under this certificate details.
 ![](https://github.com/JOOOJ/CertificationLib/blob/master/2.JPG)
+
 We can find the subject is "CN=Microsoft Root Authority, OU=Microsoft Corporation, OU=Copyright (c) 1997 Mic
 rosoft Corp."
